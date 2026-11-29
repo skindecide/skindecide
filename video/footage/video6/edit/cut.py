@@ -1,11 +1,10 @@
 """blowout of the day (video6): ~20s silent cut, picture untouched (only cut + downscale 4K->1080)."""
 import json, os, subprocess
 SRC = "raw.mp4"
-SHOTS = [  # v2
+SHOTS = [  # v3 (zijkant links-kijkend eruit)
     (21.8, 22.7, "opening voorkant, rustig (titel)"),
     (2.3, 2.6, "rondje: zijkant"),
     (3.1, 3.4, "rondje: achterkant"),
-    (4.3, 4.6, "rondje: andere zijkant (extra)"),
     (53.0, 54.3, "pin eruit, lange krul zwaait naar beneden"),
     (104.1, 105.5, "pin eruit, spiraalkrul rolt af en valt"),
     (112.2, 113.4, "bovenkant los, haar zwiept"),

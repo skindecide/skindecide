@@ -79,7 +79,8 @@ rollers. Achterkant-shot mag ruim (~3.5s). Shots waarin ze ongemakkelijk kijkt v
 ## "Rondje" (idee gebruiker, bijgesteld 2026-11-28)
 
 Bij een ronddraai-shot: 4 **bewegende** clips van ~0.3s (géén stilstaande beelden),
-voorkant → zijkant → achterkant → andere zijkant, in de echte draairichting. Snel en ritmisch.
+voorkant → zijkant → achterkant, in de echte draairichting. Snel en ritmisch.
+**Geen shot waarin ze naar links kijkt / het linkerprofiel** (2× afgewezen als ongemakkelijk).
 
 ## Begin- en eindshot (gebruiker, 2026-11-28)
 

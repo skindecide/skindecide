@@ -26,12 +26,6 @@
     },
     {
       "source": "raw",
-      "start": 4.3,
-      "end": 4.6,
-      "beat": "rondje: andere zijkant (extra)"
-    },
-    {
-      "source": "raw",
       "start": 53.0,
       "end": 54.3,
       "beat": "pin eruit, lange krul zwaait naar beneden"
@@ -91,5 +85,5 @@
       "beat": "eindresultaat: haar af, hoofd kantelen, lach"
     }
   ],
-  "total_duration_s": 15.7
+  "total_duration_s": 15.4
 }

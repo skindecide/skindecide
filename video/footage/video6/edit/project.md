@@ -11,3 +11,9 @@
 **Decisions:** opening 21.8–22.7 (rustig voor). Rondje + 4.3–4.6 (andere zijkant). Krul-drops in 4K bekeken: 53.0–54.3 en 104.1–105.5 tonen pin eruit + krul valt; 59.6 en 69.3 eruit (er valt niets). Bovenkant: 112.2, 126.2, 134.4. Zwiep 169.6 vervangen door volume 176.0–177.4 (normale afstand). Achterkant 315 eruit. Eindshot 348.0–350.4 (haar af, hoofd kantelen, lach). 15.7s.
 **Les:** pincurls in deze opname vallen plat; drops pas kiezen na check op 4K-beeld van het vallen zelf.
 **Outstanding:** feedback op v2.
+
+## Session 1c — 2026-11-29 (v3)
+
+**Feedback:** draaishot waarin ze naar links kijkt is weer ongemakkelijk.
+**Decisions:** 4.3–4.6 eruit; rondje voor → zij → achter. 15.4s.
+**Les (2e keer):** in het rondje géén zijkant/profiel waarin ze naar links kijkt.
