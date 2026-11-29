@@ -1,22 +1,21 @@
 """blowout of the day (video6): ~20s silent cut, picture untouched (only cut + downscale 4K->1080)."""
 import json, os, subprocess
 SRC = "raw.mp4"
-SHOTS = [  # v1 (formule; geen sjaal en geen airwrap in deze opname)
-    (5.6, 6.5, "opening voorkant, rustig, handen omlaag (titel)"),
+SHOTS = [  # v2
+    (21.8, 22.7, "opening voorkant, rustig (titel)"),
     (2.3, 2.6, "rondje: zijkant"),
     (3.1, 3.4, "rondje: achterkant"),
-    (52.6, 54.0, "zijlok valt"),
-    (59.6, 60.6, "krul valt links"),
-    (69.3, 70.5, "lange krullen komen los"),
-    (104.1, 105.3, "spiraalkrul rolt af"),
+    (4.3, 4.6, "rondje: andere zijkant (extra)"),
+    (53.0, 54.3, "pin eruit, lange krul zwaait naar beneden"),
+    (104.1, 105.5, "pin eruit, spiraalkrul rolt af en valt"),
     (112.2, 113.4, "bovenkant los, haar zwiept"),
+    (126.2, 127.2, "bovenkant: lok zwiept los"),
     (134.4, 135.6, "bovenkant: laatste pin, haar zwiept omhoog"),
     (151.6, 152.8, "alle krullen (glorie-shot)"),
-    (169.6, 171.0, "haarzwiep voorover"),
+    (176.0, 177.4, "volume, normale afstand (vervangt close-up zwiep)"),
     (180.0, 181.4, "volume"),
     (186.0, 187.4, "volume, lach"),
-    (315.0, 317.4, "achterkant, mooi in het midden"),
-    (362.0, 364.2, "eindresultaat: haar af, handen vrij, lach"),
+    (348.0, 350.4, "eindresultaat: haar af, hoofd kantelen, lach"),
 ]
 COLOR = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
 os.makedirs("edit/clips", exist_ok=True)

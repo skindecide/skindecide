@@ -8,9 +8,9 @@
   "ranges": [
     {
       "source": "raw",
-      "start": 5.6,
-      "end": 6.5,
-      "beat": "opening voorkant, rustig, handen omlaag (titel)"
+      "start": 21.8,
+      "end": 22.7,
+      "beat": "opening voorkant, rustig (titel)"
     },
     {
       "source": "raw",
@@ -26,33 +26,33 @@
     },
     {
       "source": "raw",
-      "start": 52.6,
-      "end": 54.0,
-      "beat": "zijlok valt"
+      "start": 4.3,
+      "end": 4.6,
+      "beat": "rondje: andere zijkant (extra)"
     },
     {
       "source": "raw",
-      "start": 59.6,
-      "end": 60.6,
-      "beat": "krul valt links"
-    },
-    {
-      "source": "raw",
-      "start": 69.3,
-      "end": 70.5,
-      "beat": "lange krullen komen los"
+      "start": 53.0,
+      "end": 54.3,
+      "beat": "pin eruit, lange krul zwaait naar beneden"
     },
     {
       "source": "raw",
       "start": 104.1,
-      "end": 105.3,
-      "beat": "spiraalkrul rolt af"
+      "end": 105.5,
+      "beat": "pin eruit, spiraalkrul rolt af en valt"
     },
     {
       "source": "raw",
       "start": 112.2,
       "end": 113.4,
       "beat": "bovenkant los, haar zwiept"
+    },
+    {
+      "source": "raw",
+      "start": 126.2,
+      "end": 127.2,
+      "beat": "bovenkant: lok zwiept los"
     },
     {
       "source": "raw",
@@ -68,9 +68,9 @@
     },
     {
       "source": "raw",
-      "start": 169.6,
-      "end": 171.0,
-      "beat": "haarzwiep voorover"
+      "start": 176.0,
+      "end": 177.4,
+      "beat": "volume, normale afstand (vervangt close-up zwiep)"
     },
     {
       "source": "raw",
@@ -86,16 +86,10 @@
     },
     {
       "source": "raw",
-      "start": 315.0,
-      "end": 317.4,
-      "beat": "achterkant, mooi in het midden"
-    },
-    {
-      "source": "raw",
-      "start": 362.0,
-      "end": 364.2,
-      "beat": "eindresultaat: haar af, handen vrij, lach"
+      "start": 348.0,
+      "end": 350.4,
+      "beat": "eindresultaat: haar af, hoofd kantelen, lach"
     }
   ],
-  "total_duration_s": 18.7
+  "total_duration_s": 15.7
 }

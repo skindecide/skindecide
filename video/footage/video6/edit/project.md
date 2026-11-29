@@ -4,3 +4,10 @@
 **Strategy:** "je kent de formule" (gebruiker) = blowout of the day-recept van video5 v6: titel "blowout|of the day" (serif stil + butter yellow glitch, 5 cycli, gap 115), ~20s stil, bewegend rondje (voor→zij→achter), mooie krullen + bovenkant, volume, gecentreerde achterkant, eindshot met haar af. Geen sjaal → opening = rustige voorkant; geen airwrap → overgeslagen.
 **Decisions:** zie `edl.json`/`cut.py` (15 shots, 18.7s). Opening 0.0–0.9 vervangen door 5.6–6.5 (eerst zwaaiende handen door titel + kin te laag). Krul-drops via OpenCV-bewegingspieken + visuele check. Kleurcheck muur: 75.2/71.7/62.0 vs 74.9/71.4/61.7.
 **Outstanding:** feedback op v1.
+
+## Session 1b — 2026-11-29 (v2)
+
+**Feedback:** eerste shot raar bewegen; 1 draaishot erbij; krul-shots moeten het vallen tonen, niet alleen pin eruit; shot op 0:10 (zwiep, te dicht bij camera) random; 2e achterkant-shot weg; mooier eindshot.
+**Decisions:** opening 21.8–22.7 (rustig voor). Rondje + 4.3–4.6 (andere zijkant). Krul-drops in 4K bekeken: 53.0–54.3 en 104.1–105.5 tonen pin eruit + krul valt; 59.6 en 69.3 eruit (er valt niets). Bovenkant: 112.2, 126.2, 134.4. Zwiep 169.6 vervangen door volume 176.0–177.4 (normale afstand). Achterkant 315 eruit. Eindshot 348.0–350.4 (haar af, hoofd kantelen, lach). 15.7s.
+**Les:** pincurls in deze opname vallen plat; drops pas kiezen na check op 4K-beeld van het vallen zelf.
+**Outstanding:** feedback op v2.
