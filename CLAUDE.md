@@ -106,6 +106,16 @@ live only in this container: it gets wiped, so they need to download them.
 - Use `--draft` renders while iterating and switch to full quality for the final render.
 - Don't re-transcribe a source that already has a transcript in `edit/transcripts/`.
 
+## Export quality (measured 2026-11-29)
+
+Sharpness is lost in encoding, not in the picture: v3 at CRF 20 kept ~40% of the source's
+fine detail. Without touching the picture:
+- Cut shots from the 4K source with `scale=1080:1920:flags=lanczos+accurate_rnd+full_chroma_int`
+  and save the intermediate clips at `-crf 10 -preset slow` (near-lossless).
+- Final render with `tools/house_style.py`: defaults `--crf 16 --preset slow` keep ~95% of the
+  detail (Laplacian variance vs a lossless 1080p downscale of the source). Don't go above 16 to
+  save space. Never sharpen: that changes the picture.
+
 ## Large uploads (Google Drive)
 
 Videos too big for the chat come in as Google Drive links shared as "anyone with the link".

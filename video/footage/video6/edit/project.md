@@ -17,3 +17,8 @@
 **Feedback:** draaishot waarin ze naar links kijkt is weer ongemakkelijk.
 **Decisions:** 4.3–4.6 eruit; rondje voor → zij → achter. 15.4s.
 **Les (2e keer):** in het rondje géén zijkant/profiel waarin ze naar links kijkt.
+
+## Session 1d — 2026-11-29 (v3 HQ)
+
+**Feedback:** kwaliteit beter/scherper.
+**Decisions:** geen verscherping (beeldregel). Tussenclips nu lanczos+accurate_rnd+full_chroma_int, CRF 10 slow; eindrender CRF 16 slow. Gemeten (Laplacian-variantie gezicht/haar, frame 349s): origineel 62.3, v3 (CRF20) 23.8, HQ CRF14 66.5 (182 MB), HQ CRF16 59.0 (126 MB) → CRF16 gekozen en standaard gemaakt.
