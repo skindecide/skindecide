@@ -28,3 +28,8 @@
 **Feedback:** betere openingsshot.
 **Decisions:** opening 0.0–0.7 (dichtbij, lach, pincurls groot, vóór de handen in beeld komen). Titel lager (--title-y 1190) omdat ze dichter bij de camera staat; titel 0–1.4s. HQ-pijplijn (CRF10 tussenclips, CRF16 slow eind). 15.2s, 123 MB.
 **Outstanding:** feedback op v4.
+
+## Definitief — 2026-11-29
+
+Gebruiker kon de 123 MB-versie niet downloaden via de chat. Varianten gemeten (detail t.o.v. lossless 1080p van bron): 60fps CRF19 58 MB 66%, 60fps CRF21 31 MB 38%, 30fps CRF16 102 MB 106%, 30fps CRF17 88 MB 98%, **30fps CRF19 61 MB 87% → definitief** (`exports/blowout-of-the-day-2-DEFINITIEF.mp4`).
+**Les:** voor aflevering via de chat ~60 MB aanhouden; 30fps geeft bij die grootte veel meer detail dan 60fps.

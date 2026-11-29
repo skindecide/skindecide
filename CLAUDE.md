@@ -115,6 +115,9 @@ fine detail. Without touching the picture:
 - Final render with `tools/house_style.py`: defaults `--crf 16 --preset slow` keep ~95% of the
   detail (Laplacian variance vs a lossless 1080p downscale of the source). Don't go above 16 to
   save space. Never sharpen: that changes the picture.
+- **Delivery through the chat:** files over ~100 MB may fail to download on the user's phone.
+  Make the deliverable ~60 MB: at that size 30fps CRF 19 kept 87% of the detail against 66% for
+  60fps CRF 19 (same file size), so deliver 30fps unless the user asks for 60.
 
 ## Large uploads (Google Drive)
 
