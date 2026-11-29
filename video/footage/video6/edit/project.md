@@ -22,3 +22,9 @@
 
 **Feedback:** kwaliteit beter/scherper.
 **Decisions:** geen verscherping (beeldregel). Tussenclips nu lanczos+accurate_rnd+full_chroma_int, CRF 10 slow; eindrender CRF 16 slow. Gemeten (Laplacian-variantie gezicht/haar, frame 349s): origineel 62.3, v3 (CRF20) 23.8, HQ CRF14 66.5 (182 MB), HQ CRF16 59.0 (126 MB) → CRF16 gekozen en standaard gemaakt.
+
+## Session 1e — 2026-11-29 (v4)
+
+**Feedback:** betere openingsshot.
+**Decisions:** opening 0.0–0.7 (dichtbij, lach, pincurls groot, vóór de handen in beeld komen). Titel lager (--title-y 1190) omdat ze dichter bij de camera staat; titel 0–1.4s. HQ-pijplijn (CRF10 tussenclips, CRF16 slow eind). 15.2s, 123 MB.
+**Outstanding:** feedback op v4.
