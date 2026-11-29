@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "sources": {
+    "raw": "raw.mp4"
+  },
+  "output": "1080x1920@60, silent",
+  "title": "another day | another blowout",
+  "ranges": [
+    {
+      "source": "raw",
+      "start": 5.6,
+      "end": 6.5,
+      "beat": "opening voorkant, rustig, handen omlaag (titel)"
+    },
+    {
+      "source": "raw",
+      "start": 2.3,
+      "end": 2.6,
+      "beat": "rondje: zijkant"
+    },
+    {
+      "source": "raw",
+      "start": 3.1,
+      "end": 3.4,
+      "beat": "rondje: achterkant"
+    },
+    {
+      "source": "raw",
+      "start": 52.6,
+      "end": 54.0,
+      "beat": "zijlok valt"
+    },
+    {
+      "source": "raw",
+      "start": 59.6,
+      "end": 60.6,
+      "beat": "krul valt links"
+    },
+    {
+      "source": "raw",
+      "start": 69.3,
+      "end": 70.5,
+      "beat": "lange krullen komen los"
+    },
+    {
+      "source": "raw",
+      "start": 104.1,
+      "end": 105.3,
+      "beat": "spiraalkrul rolt af"
+    },
+    {
+      "source": "raw",
+      "start": 112.2,
+      "end": 113.4,
+      "beat": "bovenkant los, haar zwiept"
+    },
+    {
+      "source": "raw",
+      "start": 134.4,
+      "end": 135.6,
+      "beat": "bovenkant: laatste pin, haar zwiept omhoog"
+    },
+    {
+      "source": "raw",
+      "start": 151.6,
+      "end": 152.8,
+      "beat": "alle krullen (glorie-shot)"
+    },
+    {
+      "source": "raw",
+      "start": 169.6,
+      "end": 171.0,
+      "beat": "haarzwiep voorover"
+    },
+    {
+      "source": "raw",
+      "start": 180.0,
+      "end": 181.4,
+      "beat": "volume"
+    },
+    {
+      "source": "raw",
+      "start": 186.0,
+      "end": 187.4,
+      "beat": "volume, lach"
+    },
+    {
+      "source": "raw",
+      "start": 315.0,
+      "end": 317.4,
+      "beat": "achterkant, mooi in het midden"
+    },
+    {
+      "source": "raw",
+      "start": 362.0,
+      "end": 364.2,
+      "beat": "eindresultaat: haar af, handen vrij, lach"
+    }
+  ],
+  "total_duration_s": 18.7
+}
