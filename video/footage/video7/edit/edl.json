@@ -8,9 +8,9 @@
   "ranges": [
     {
       "source": "raw",
-      "start": 6.4,
-      "end": 8.4,
-      "beat": "opening: doorlopende draai voor -> zij -> achter (titel)"
+      "start": 7.9,
+      "end": 9.5,
+      "beat": "opening: achterkant knot + klemmen, geen gezicht (titel)"
     },
     {
       "source": "raw",
@@ -61,5 +61,5 @@
       "beat": "eindresultaat: haar af, handen vrij, lach"
     }
   ],
-  "total_duration_s": 15.5
+  "total_duration_s": 15.1
 }

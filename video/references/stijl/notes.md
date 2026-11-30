@@ -90,5 +90,5 @@ een moment waarop het haar áf is (handen vrij, poseren/lachen), niet terwijl ze
 ## Opening (gebruiker, 2026-11-30)
 
 Niet openen met een shot waarin ze stilstaat en in de camera kijkt (meermaals "ongemakkelijk").
-Open met beweging die het haar laat zien, bij voorkeur de **doorlopende draai** (voor → zij → achter)
-met de titel eroverheen. Bij twijfel een genummerd overzicht van opties sturen en laten kiezen.
+Open met het haar en **zonder gezicht**: bij voorkeur de **achterkant** van het kapsel (knot/klemmen/pins)
+met de titel eroverheen (gebruiker 2026-11-30, na draai-opening). Bij twijfel een genummerd overzicht van opties sturen en laten kiezen.

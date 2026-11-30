@@ -18,3 +18,9 @@
 **Decisions:** aparte opening + rondje-knipjes vervangen door één doorlopende draai 6.4–8.4 (voor → zij-rechts → achter) met titel 0–1.9s. 15.5s, 30fps CRF19 = 46 MB.
 **Les:** gebruiker vindt stilstaande "kijk in de camera"-openingen snel ongemakkelijk; openen met beweging/haar (draai) werkt beter. Bij 2× afwijzing opties laten kiezen.
 **Outstanding:** feedback op v3.
+
+## Session 1d — 2026-11-30 (v4)
+
+**Feedback:** eerste shot met de achterkant beginnen, niet met gezicht in beeld.
+**Decisions:** opening 7.9–9.5 (alleen achterkant knot + klemmen) met titel 0–1.5s; draai-opening vervalt. 15.1s, 30fps CRF19 = 45 MB.
+**Outstanding:** feedback op v4.
