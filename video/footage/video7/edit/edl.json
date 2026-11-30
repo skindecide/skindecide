@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "sources": {
+    "raw": "raw.mp4"
+  },
+  "output": "1080x1920@60, silent",
+  "title": "another day | another blowout",
+  "ranges": [
+    {
+      "source": "raw",
+      "start": 0.0,
+      "end": 0.8,
+      "beat": "opening: knot van voren, lach (titel)"
+    },
+    {
+      "source": "raw",
+      "start": 6.6,
+      "end": 6.9,
+      "beat": "rondje: zijkant (kijkt naar rechts)"
+    },
+    {
+      "source": "raw",
+      "start": 8.0,
+      "end": 8.3,
+      "beat": "rondje: achterkant"
+    },
+    {
+      "source": "raw",
+      "start": 29.8,
+      "end": 31.4,
+      "beat": "klem zijkant eruit, lok komt los"
+    },
+    {
+      "source": "raw",
+      "start": 33.6,
+      "end": 35.0,
+      "beat": "lok zijkant valt"
+    },
+    {
+      "source": "raw",
+      "start": 54.6,
+      "end": 56.4,
+      "beat": "klem bovenop eruit, al het haar valt naar voren"
+    },
+    {
+      "source": "raw",
+      "start": 64.4,
+      "end": 65.4,
+      "beat": "haarzwiep, normale afstand"
+    },
+    {
+      "source": "raw",
+      "start": 82.3,
+      "end": 83.6,
+      "beat": "volume, grote krullen"
+    },
+    {
+      "source": "raw",
+      "start": 93.0,
+      "end": 94.4,
+      "beat": "volume, lach"
+    },
+    {
+      "source": "raw",
+      "start": 132.6,
+      "end": 134.8,
+      "beat": "achterkant, mooi in het midden"
+    },
+    {
+      "source": "raw",
+      "start": 193.0,
+      "end": 195.4,
+      "beat": "eindresultaat: haar af, handen vrij, lach"
+    }
+  ],
+  "total_duration_s": 14.5
+}
