@@ -8,9 +8,9 @@
   "ranges": [
     {
       "source": "raw",
-      "start": 0.0,
-      "end": 0.8,
-      "beat": "opening: knot van voren, lach (titel)"
+      "start": 13.2,
+      "end": 14.1,
+      "beat": "opening: rustig recht voor camera, knot zichtbaar (titel)"
     },
     {
       "source": "raw",
@@ -44,9 +44,9 @@
     },
     {
       "source": "raw",
-      "start": 64.4,
-      "end": 65.4,
-      "beat": "haarzwiep, normale afstand"
+      "start": 60.1,
+      "end": 61.5,
+      "beat": "hoofd omhoog na loslaten: gezicht + spiraalkrul zichtbaar"
     },
     {
       "source": "raw",
@@ -73,5 +73,5 @@
       "beat": "eindresultaat: haar af, handen vrij, lach"
     }
   ],
-  "total_duration_s": 14.5
+  "total_duration_s": 15.0
 }
