@@ -8,21 +8,9 @@
   "ranges": [
     {
       "source": "raw",
-      "start": 13.2,
-      "end": 14.1,
-      "beat": "opening: rustig recht voor camera, knot zichtbaar (titel)"
-    },
-    {
-      "source": "raw",
-      "start": 6.6,
-      "end": 6.9,
-      "beat": "rondje: zijkant (kijkt naar rechts)"
-    },
-    {
-      "source": "raw",
-      "start": 8.0,
-      "end": 8.3,
-      "beat": "rondje: achterkant"
+      "start": 6.4,
+      "end": 8.4,
+      "beat": "opening: doorlopende draai voor -> zij -> achter (titel)"
     },
     {
       "source": "raw",
@@ -73,5 +61,5 @@
       "beat": "eindresultaat: haar af, handen vrij, lach"
     }
   ],
-  "total_duration_s": 15.0
+  "total_duration_s": 15.5
 }

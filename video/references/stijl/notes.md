@@ -86,3 +86,9 @@ voorkant → zijkant → achterkant, in de echte draairichting. Snel en ritmisch
 
 Beginshot (sjaal/doek af) kort houden (~1.5s): start pas bij het optillen. Eindshot: kies
 een moment waarop het haar áf is (handen vrij, poseren/lachen), niet terwijl ze het nog goedzet.
+
+## Opening (gebruiker, 2026-11-30)
+
+Niet openen met een shot waarin ze stilstaat en in de camera kijkt (meermaals "ongemakkelijk").
+Open met beweging die het haar laat zien, bij voorkeur de **doorlopende draai** (voor → zij → achter)
+met de titel eroverheen. Bij twijfel een genummerd overzicht van opties sturen en laten kiezen.

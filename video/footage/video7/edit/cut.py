@@ -1,10 +1,8 @@
 """blowout of the day (video7): ~20s silent cut, picture untouched (only cut + downscale 4K->1080)."""
 import json, os, subprocess
 SRC = "raw.mp4"
-SHOTS = [  # v2 (formule; heatless krulset/knot met houten klemmen)
-    (13.2, 14.1, "opening: rustig recht voor camera, knot zichtbaar (titel)"),
-    (6.6, 6.9, "rondje: zijkant (kijkt naar rechts)"),
-    (8.0, 8.3, "rondje: achterkant"),
+SHOTS = [  # v3 (start bij de draai, gebruiker)
+    (6.4, 8.4, "opening: doorlopende draai voor -> zij -> achter (titel)"),
     (29.8, 31.4, "klem zijkant eruit, lok komt los"),
     (33.6, 35.0, "lok zijkant valt"),
     (54.6, 56.4, "klem bovenop eruit, al het haar valt naar voren"),

@@ -11,3 +11,10 @@
 **Decisions:** opening 13.2–14.1 (rustig recht voor camera, knot zichtbaar, handen omlaag). Draaishot 64.4–65.4 vervangen door 60.1–61.5 (hoofd omhoog na loslaten: gezicht + spiraalkrul). 15.0s, 30fps CRF19 = 44 MB.
 **Les:** na een reveal een shot kiezen waarin het haar zelf goed zichtbaar is, geen draai/zwiep waarin alleen beweging te zien is.
 **Outstanding:** feedback op v2.
+
+## Session 1c — 2026-11-30 (v3)
+
+**Feedback:** eerste shot weer ongemakkelijk (2e keer). Opties A–D getoond (`exports/opening-opties.jpg`); gebruiker: "begin maar bij het shot dat ik draai".
+**Decisions:** aparte opening + rondje-knipjes vervangen door één doorlopende draai 6.4–8.4 (voor → zij-rechts → achter) met titel 0–1.9s. 15.5s, 30fps CRF19 = 46 MB.
+**Les:** gebruiker vindt stilstaande "kijk in de camera"-openingen snel ongemakkelijk; openen met beweging/haar (draai) werkt beter. Bij 2× afwijzing opties laten kiezen.
+**Outstanding:** feedback op v3.
