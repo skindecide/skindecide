@@ -1,16 +1,16 @@
 """blowout of the day (video8): ~20s silent cut, picture untouched (only cut + downscale 4K->1080)."""
 import json, os, subprocess
 SRC = "raw.mp4"
-SHOTS = [  # v1 (formule: opening achterkant zonder gezicht)
+SHOTS = [  # v2 (formule: opening achterkant zonder gezicht)
     (3.6, 4.8, "opening: achterkant pincurls + gouden klemmen, geen gezicht (titel)"),
     (21.0, 22.4, "pin eruit, lange krul springt naar beneden"),
     (47.0, 48.3, "pin eruit, spiraalkrul komt vrij"),
     (50.3, 51.3, "spiraalkrullen hangen los"),
     (79.6, 80.6, "bovenkant: pin eruit, krul bovenop valt"),
     (90.0, 91.3, "alle krullen (glorie-shot)"),
-    (106.0, 107.4, "achterkant krullen, mooi in het midden"),
     (146.0, 147.4, "volume, grote krullen"),
-    (157.6, 159.2, "achterkant blowout, gecentreerd"),
+    (209.2, 210.6, "airwrap: voorlok om de airwrap"),
+    (214.4, 215.8, "airwrap los, lok springt terug"),
     (264.0, 266.6, "eindresultaat: haar af, lach"),
 ]
 COLOR = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]

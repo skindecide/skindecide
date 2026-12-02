@@ -44,21 +44,21 @@
     },
     {
       "source": "raw",
-      "start": 106.0,
-      "end": 107.4,
-      "beat": "achterkant krullen, mooi in het midden"
-    },
-    {
-      "source": "raw",
       "start": 146.0,
       "end": 147.4,
       "beat": "volume, grote krullen"
     },
     {
       "source": "raw",
-      "start": 157.6,
-      "end": 159.2,
-      "beat": "achterkant blowout, gecentreerd"
+      "start": 209.2,
+      "end": 210.6,
+      "beat": "airwrap: voorlok om de airwrap"
+    },
+    {
+      "source": "raw",
+      "start": 214.4,
+      "end": 215.8,
+      "beat": "airwrap los, lok springt terug"
     },
     {
       "source": "raw",
@@ -67,5 +67,5 @@
       "beat": "eindresultaat: haar af, lach"
     }
   ],
-  "total_duration_s": 14.2
+  "total_duration_s": 14.0
 }
