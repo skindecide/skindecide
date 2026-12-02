@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "sources": {
+    "raw": "raw.mp4"
+  },
+  "output": "1080x1920@60, silent",
+  "title": "another day | another blowout",
+  "ranges": [
+    {
+      "source": "raw",
+      "start": 3.6,
+      "end": 4.8,
+      "beat": "opening: achterkant pincurls + gouden klemmen, geen gezicht (titel)"
+    },
+    {
+      "source": "raw",
+      "start": 21.0,
+      "end": 22.4,
+      "beat": "pin eruit, lange krul springt naar beneden"
+    },
+    {
+      "source": "raw",
+      "start": 47.0,
+      "end": 48.3,
+      "beat": "pin eruit, spiraalkrul komt vrij"
+    },
+    {
+      "source": "raw",
+      "start": 50.3,
+      "end": 51.3,
+      "beat": "spiraalkrullen hangen los"
+    },
+    {
+      "source": "raw",
+      "start": 79.6,
+      "end": 80.6,
+      "beat": "bovenkant: pin eruit, krul bovenop valt"
+    },
+    {
+      "source": "raw",
+      "start": 90.0,
+      "end": 91.3,
+      "beat": "alle krullen (glorie-shot)"
+    },
+    {
+      "source": "raw",
+      "start": 106.0,
+      "end": 107.4,
+      "beat": "achterkant krullen, mooi in het midden"
+    },
+    {
+      "source": "raw",
+      "start": 146.0,
+      "end": 147.4,
+      "beat": "volume, grote krullen"
+    },
+    {
+      "source": "raw",
+      "start": 157.6,
+      "end": 159.2,
+      "beat": "achterkant blowout, gecentreerd"
+    },
+    {
+      "source": "raw",
+      "start": 264.0,
+      "end": 266.6,
+      "beat": "eindresultaat: haar af, lach"
+    }
+  ],
+  "total_duration_s": 14.2
+}
