@@ -16,3 +16,9 @@
 **Feedback:** shirt goeddoen (eindshot) hoeft niet.
 **Decisions:** eindshot 745.0 → 749.0–751.6 (rustig, handen omlaag, hoofd draait, rollers zichtbaar). 17.6s, 46 MB.
 **Les:** shots waarin ze kleding/shirt goeddoet vermijden.
+
+## Session 1d — 2026-12-05 (v4)
+
+**Feedback:** eind cleaner (weer kleding goeddoen); shots vlotter; rol-shots waarin ze normaal kijkt.
+**Decisions:** alle shots ~1.0–1.1s; rol-shots ingekort tot het deel met rustige blik (4K-check); eindshot 748.8–750.4 (rustig, geen handen aan kleding). 11.7s, 31 MB.
+**Les:** standaard ~1s per proces-shot; eindshot kort en stil.

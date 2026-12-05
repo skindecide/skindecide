@@ -14,64 +14,64 @@
     },
     {
       "source": "raw",
-      "start": 175.0,
-      "end": 176.4,
-      "beat": "krul van de airwrap, krul hangt"
+      "start": 175.2,
+      "end": 176.2,
+      "beat": "krul van de airwrap"
     },
     {
       "source": "raw",
-      "start": 360.5,
-      "end": 361.9,
+      "start": 360.8,
+      "end": 361.8,
       "beat": "airwrap lok"
     },
     {
       "source": "raw",
       "start": 370.5,
-      "end": 372.3,
-      "beat": "lok in roze roller rollen"
+      "end": 371.6,
+      "beat": "lok in roze roller, rustige blik"
     },
     {
       "source": "raw",
-      "start": 523.0,
-      "end": 524.4,
+      "start": 523.2,
+      "end": 524.2,
       "beat": "airwrap bovenop"
     },
     {
       "source": "raw",
-      "start": 538.5,
-      "end": 540.3,
-      "beat": "lok in roller rollen"
+      "start": 538.7,
+      "end": 539.7,
+      "beat": "lok in roller, rustige blik"
     },
     {
       "source": "raw",
-      "start": 563.0,
-      "end": 564.4,
+      "start": 563.2,
+      "end": 564.2,
       "beat": "airwrap over de bovenkant"
     },
     {
       "source": "raw",
-      "start": 576.5,
-      "end": 578.3,
-      "beat": "lok in paarse roller rollen"
+      "start": 576.6,
+      "end": 577.7,
+      "beat": "lok in paarse roller, rustige blik"
     },
     {
       "source": "raw",
-      "start": 706.0,
-      "end": 707.4,
+      "start": 706.2,
+      "end": 707.2,
       "beat": "airwrap pony"
     },
     {
       "source": "raw",
-      "start": 727.5,
-      "end": 729.3,
-      "beat": "pony in roller rollen"
+      "start": 727.4,
+      "end": 728.5,
+      "beat": "pony in roller"
     },
     {
       "source": "raw",
-      "start": 749.0,
-      "end": 751.6,
-      "beat": "einde: rustig, hoofd vol rollers, handen omlaag (geen shirt goeddoen)"
+      "start": 748.8,
+      "end": 750.4,
+      "beat": "einde: rustig, rollers, geen kleding goeddoen"
     }
   ],
-  "total_duration_s": 17.6
+  "total_duration_s": 11.7
 }
