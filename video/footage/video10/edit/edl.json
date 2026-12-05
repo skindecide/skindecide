@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "sources": {
+    "raw": "raw.mp4"
+  },
+  "output": "1080x1920@60, silent",
+  "title": "another day | another blowout",
+  "ranges": [
+    {
+      "source": "raw",
+      "start": 757.5,
+      "end": 758.3,
+      "beat": "opening: achterkant vol rollers, geen gezicht (titel)"
+    },
+    {
+      "source": "raw",
+      "start": 100.5,
+      "end": 101.9,
+      "beat": "lok om de airwrap"
+    },
+    {
+      "source": "raw",
+      "start": 175.0,
+      "end": 176.4,
+      "beat": "krul van de airwrap, krul hangt"
+    },
+    {
+      "source": "raw",
+      "start": 218.0,
+      "end": 219.4,
+      "beat": "airwrap, volgende lok"
+    },
+    {
+      "source": "raw",
+      "start": 425.0,
+      "end": 426.4,
+      "beat": "roze roller pakken"
+    },
+    {
+      "source": "raw",
+      "start": 434.5,
+      "end": 435.9,
+      "beat": "roller erin draaien"
+    },
+    {
+      "source": "raw",
+      "start": 603.5,
+      "end": 604.9,
+      "beat": "bovenkant gefohnd, volume"
+    },
+    {
+      "source": "raw",
+      "start": 713.0,
+      "end": 714.4,
+      "beat": "airwrap over de rollers"
+    },
+    {
+      "source": "raw",
+      "start": 745.0,
+      "end": 747.6,
+      "beat": "einde: hoofd vol rollers"
+    }
+  ],
+  "total_duration_s": 13.2
+}
