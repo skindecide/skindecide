@@ -4,3 +4,9 @@
 **Strategy (gebruiker):** "blowout of the day part 1"; uithalen wordt part 2 (aparte opname). Titel "blowout|of the day|part 1" (part 1 als kleine witte ondertitel). Opening achterkant vol rollers zonder gezicht (757.5–758.3, enige frames zonder profiel). Proces: airwrap → rollers erin → airwrap over rollers → einde hoofd vol rollers.
 **Decisions:** zie `edl.json`/`cut.py` (9 shots, 13.2s, 36 MB).
 **Outstanding:** feedback op v1; part 2 (uithalen) als nieuwe opname.
+
+## Session 1b — 2026-12-05 (v2)
+
+**Feedback:** meer rol-shots: eerst airwrap, dan inrollen.
+**Decisions:** 4 paren airwrap → inrollen: 360.5/370.5, 523.0/538.5, 563.0/576.5, 706.0/727.5 (pony). Weg: 100.5, 218, 425, 434.5, 603.5, 713. 17.6s, 46 MB.
+**Outstanding:** feedback op v2; part 2.

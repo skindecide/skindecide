@@ -14,45 +14,57 @@
     },
     {
       "source": "raw",
-      "start": 100.5,
-      "end": 101.9,
-      "beat": "lok om de airwrap"
-    },
-    {
-      "source": "raw",
       "start": 175.0,
       "end": 176.4,
       "beat": "krul van de airwrap, krul hangt"
     },
     {
       "source": "raw",
-      "start": 218.0,
-      "end": 219.4,
-      "beat": "airwrap, volgende lok"
+      "start": 360.5,
+      "end": 361.9,
+      "beat": "airwrap lok"
     },
     {
       "source": "raw",
-      "start": 425.0,
-      "end": 426.4,
-      "beat": "roze roller pakken"
+      "start": 370.5,
+      "end": 372.3,
+      "beat": "lok in roze roller rollen"
     },
     {
       "source": "raw",
-      "start": 434.5,
-      "end": 435.9,
-      "beat": "roller erin draaien"
+      "start": 523.0,
+      "end": 524.4,
+      "beat": "airwrap bovenop"
     },
     {
       "source": "raw",
-      "start": 603.5,
-      "end": 604.9,
-      "beat": "bovenkant gefohnd, volume"
+      "start": 538.5,
+      "end": 540.3,
+      "beat": "lok in roller rollen"
     },
     {
       "source": "raw",
-      "start": 713.0,
-      "end": 714.4,
-      "beat": "airwrap over de rollers"
+      "start": 563.0,
+      "end": 564.4,
+      "beat": "airwrap over de bovenkant"
+    },
+    {
+      "source": "raw",
+      "start": 576.5,
+      "end": 578.3,
+      "beat": "lok in paarse roller rollen"
+    },
+    {
+      "source": "raw",
+      "start": 706.0,
+      "end": 707.4,
+      "beat": "airwrap pony"
+    },
+    {
+      "source": "raw",
+      "start": 727.5,
+      "end": 729.3,
+      "beat": "pony in roller rollen"
     },
     {
       "source": "raw",
@@ -61,5 +73,5 @@
       "beat": "einde: hoofd vol rollers"
     }
   ],
-  "total_duration_s": 13.2
+  "total_duration_s": 17.6
 }
