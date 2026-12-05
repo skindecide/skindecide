@@ -1,7 +1,7 @@
 """blowout of the day part 1 (video10): ~20s silent cut, picture untouched (only cut + downscale 4K->1080)."""
 import json, os, subprocess
 SRC = "raw.mp4"
-SHOTS = [  # v2 (meer rol-shots: steeds airwrap -> inrollen)
+SHOTS = [  # v3 (meer rol-shots: steeds airwrap -> inrollen)
     (757.5, 758.3, "opening: achterkant vol rollers, geen gezicht (titel)"),
     (175.0, 176.4, "krul van de airwrap, krul hangt"),
     (360.5, 361.9, "airwrap lok"),
@@ -12,7 +12,7 @@ SHOTS = [  # v2 (meer rol-shots: steeds airwrap -> inrollen)
     (576.5, 578.3, "lok in paarse roller rollen"),
     (706.0, 707.4, "airwrap pony"),
     (727.5, 729.3, "pony in roller rollen"),
-    (745.0, 747.6, "einde: hoofd vol rollers"),
+    (749.0, 751.6, "einde: rustig, hoofd vol rollers, handen omlaag (geen shirt goeddoen)"),
 ]
 COLOR = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
 os.makedirs("edit/clips_hq", exist_ok=True)

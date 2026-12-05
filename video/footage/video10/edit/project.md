@@ -10,3 +10,9 @@
 **Feedback:** meer rol-shots: eerst airwrap, dan inrollen.
 **Decisions:** 4 paren airwrap → inrollen: 360.5/370.5, 523.0/538.5, 563.0/576.5, 706.0/727.5 (pony). Weg: 100.5, 218, 425, 434.5, 603.5, 713. 17.6s, 46 MB.
 **Outstanding:** feedback op v2; part 2.
+
+## Session 1c — 2026-12-05 (v3)
+
+**Feedback:** shirt goeddoen (eindshot) hoeft niet.
+**Decisions:** eindshot 745.0 → 749.0–751.6 (rustig, handen omlaag, hoofd draait, rollers zichtbaar). 17.6s, 46 MB.
+**Les:** shots waarin ze kleding/shirt goeddoet vermijden.
