@@ -32,3 +32,8 @@
 
 **Feedback:** meer inrol-stukjes; eindscene gek → hoofd vol rollers laten zien.
 **Decisions:** + 438.0, 497.4, 584.2, 735.2 (inrollen/vastzetten), nu 8 rol-shots. Einde 760.0–761.8: achterhoofd vol rollers, dichtbij (geen gezicht). 17 shots, 18.2s, 49 MB.
+
+## Session 1g — 2026-12-06 (v7)
+
+**Feedback:** "Beter!" + eindtekst "go to part 2 for the results".
+**Decisions:** laatste 1.8s: "go to part 2" (Instrument Serif Italic crème 130px, y=1130) + "for the results" (90px, y=1240), fade-in 0.2s, toegevoegd aan final_v7.ass. 18.2s, 49 MB.
