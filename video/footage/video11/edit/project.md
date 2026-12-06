@@ -15,3 +15,8 @@
 **Feedback:** alleen uitrol-shots waar de roller niet vastzit aan de rest van het haar.
 **Decisions:** in 4K gecheckt; weg: 99.0, 133.8, 143.6 (roller trekt aan/zit tussen ander haar). Blijven: 31.2, 68.8, 101.8 (los afrollen); + 188.4 (paarse roller voorkant). 11.8s.
 **Les:** uitrol-shots kiezen waarin de roller vrij van een losse streng afrolt.
+
+## Session 1d — 2026-12-06 (v4)
+
+**Feedback:** meer rolshots zoals de eerste twee (krul valt mooi).
+**Decisions:** + 43.8 (paarse roller zijkant), 63.0 (roze roller zijkant), 82.8 (paarse roller, krul valt), 157.0 (roller zijkant afrollen); 4K-check: los van ander haar. 8 uitrol-shots chronologisch. CRF 20 voor bestandsgrootte.
