@@ -9,3 +9,9 @@
 
 **Feedback:** meer shots waarin je de krul ziet vallen (uitrollen → krul valt); beginshot haar links → in het midden.
 **Decisions:** opening 254.4–255.4 (gecentreerd). Uitrol-shots verlengd tot ~1.6s zodat het vallen erin zit: 31.2, 68.8, 99.0, 101.8, 133.8, 143.6. 14.3s, 64 MB.
+
+## Session 1c — 2026-12-06 (v3)
+
+**Feedback:** alleen uitrol-shots waar de roller niet vastzit aan de rest van het haar.
+**Decisions:** in 4K gecheckt; weg: 99.0, 133.8, 143.6 (roller trekt aan/zit tussen ander haar). Blijven: 31.2, 68.8, 101.8 (los afrollen); + 188.4 (paarse roller voorkant). 11.8s.
+**Les:** uitrol-shots kiezen waarin de roller vrij van een losse streng afrolt.
