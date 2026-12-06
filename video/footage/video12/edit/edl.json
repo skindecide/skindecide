@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "sources": {
+    "raw": "raw.mp4"
+  },
+  "output": "1080x1920@60, silent",
+  "title": "another day | another blowout",
+  "ranges": [
+    {
+      "source": "raw",
+      "start": 2.7,
+      "end": 3.7,
+      "beat": "opening: achterkant vol rollers, geen gezicht (titel)"
+    },
+    {
+      "source": "raw",
+      "start": 51.5,
+      "end": 53.1,
+      "beat": "paarse roller eruit, haar valt"
+    },
+    {
+      "source": "raw",
+      "start": 60.6,
+      "end": 62.0,
+      "beat": "paarse roller zijkant eruit, krul valt"
+    },
+    {
+      "source": "raw",
+      "start": 79.0,
+      "end": 80.4,
+      "beat": "paarse roller afgerold, streng valt"
+    },
+    {
+      "source": "raw",
+      "start": 86.2,
+      "end": 87.8,
+      "beat": "paarse roller eruit, krul valt"
+    },
+    {
+      "source": "raw",
+      "start": 168.8,
+      "end": 170.2,
+      "beat": "bovenste roze rollers eruit"
+    },
+    {
+      "source": "raw",
+      "start": 187.7,
+      "end": 189.1,
+      "beat": "roze roller bovenop eruit, haar valt"
+    },
+    {
+      "source": "raw",
+      "start": 209.3,
+      "end": 210.5,
+      "beat": "volume, grote krullen"
+    },
+    {
+      "source": "raw",
+      "start": 228.6,
+      "end": 230.0,
+      "beat": "volume, resultaat"
+    },
+    {
+      "source": "raw",
+      "start": 346.0,
+      "end": 347.4,
+      "beat": "einde: resultaat, handen niet in beeld"
+    }
+  ],
+  "total_duration_s": 13.8
+}
