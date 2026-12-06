@@ -4,3 +4,8 @@
 **Strategy:** titel "blowout|of the day|part 2"; opening achterkant krullen zonder gezicht (er is geen achterkant met rollers), rollers eruit (OpenCV-pieken + check), bovenste rollers, volume, eindshot resultaat zonder handen aan kleding. ~1s per shot.
 **Decisions:** zie `edl.json`/`cut.py` (9 shots, 10.4s, 46 MB). Opening 246.3–247.3 (249.2 was rommelig).
 **Outstanding:** feedback op v1.
+
+## Session 1b — 2026-12-06 (v2)
+
+**Feedback:** meer shots waarin je de krul ziet vallen (uitrollen → krul valt); beginshot haar links → in het midden.
+**Decisions:** opening 254.4–255.4 (gecentreerd). Uitrol-shots verlengd tot ~1.6s zodat het vallen erin zit: 31.2, 68.8, 99.0, 101.8, 133.8, 143.6. 14.3s, 64 MB.
