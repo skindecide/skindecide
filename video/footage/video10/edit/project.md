@@ -27,3 +27,8 @@
 
 **Feedback:** meer rolshots; eindscene alleen in camera kijken met rollers, niet shirt goeddoen.
 **Decisions:** + 433.0 (roller bij oor) en 731.4 (bovenste roller vastzetten). Eindshot 786.5–787.7 (kijkt in camera, handen niet in beeld). 13 shots, 13.5s, 36 MB.
+
+## Session 1f — 2026-12-06 (v6)
+
+**Feedback:** meer inrol-stukjes; eindscene gek → hoofd vol rollers laten zien.
+**Decisions:** + 438.0, 497.4, 584.2, 735.2 (inrollen/vastzetten), nu 8 rol-shots. Einde 760.0–761.8: achterhoofd vol rollers, dichtbij (geen gezicht). 17 shots, 18.2s, 49 MB.

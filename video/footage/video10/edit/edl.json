@@ -28,13 +28,25 @@
       "source": "raw",
       "start": 370.5,
       "end": 371.6,
-      "beat": "lok in roze roller, rustige blik"
+      "beat": "lok in roze roller"
     },
     {
       "source": "raw",
       "start": 433.0,
       "end": 434.1,
       "beat": "roller bij oor indraaien"
+    },
+    {
+      "source": "raw",
+      "start": 438.0,
+      "end": 439.0,
+      "beat": "roller bij slaap indraaien"
+    },
+    {
+      "source": "raw",
+      "start": 497.4,
+      "end": 498.4,
+      "beat": "roller achter oor indraaien"
     },
     {
       "source": "raw",
@@ -46,7 +58,7 @@
       "source": "raw",
       "start": 538.7,
       "end": 539.7,
-      "beat": "lok in roller, rustige blik"
+      "beat": "lok in roller"
     },
     {
       "source": "raw",
@@ -58,7 +70,13 @@
       "source": "raw",
       "start": 576.6,
       "end": 577.7,
-      "beat": "lok in paarse roller, rustige blik"
+      "beat": "lok in paarse roller"
+    },
+    {
+      "source": "raw",
+      "start": 584.2,
+      "end": 585.3,
+      "beat": "paarse roller bij gezicht indraaien"
     },
     {
       "source": "raw",
@@ -76,14 +94,20 @@
       "source": "raw",
       "start": 731.4,
       "end": 732.5,
-      "beat": "bovenste roller vastzetten, rustige blik"
+      "beat": "bovenste roller vastzetten"
     },
     {
       "source": "raw",
-      "start": 786.5,
-      "end": 787.7,
-      "beat": "einde: kijkt in camera met rollers, handen niet in beeld"
+      "start": 735.2,
+      "end": 736.2,
+      "beat": "roller bovenop vastzetten"
+    },
+    {
+      "source": "raw",
+      "start": 760.0,
+      "end": 761.8,
+      "beat": "einde: achterhoofd vol rollers, dichtbij"
     }
   ],
-  "total_duration_s": 13.5
+  "total_duration_s": 18.2
 }

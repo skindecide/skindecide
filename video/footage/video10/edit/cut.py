@@ -1,20 +1,24 @@
 """blowout of the day part 1 (video10): ~20s silent cut, picture untouched (only cut + downscale 4K->1080)."""
 import json, os, subprocess
 SRC = "raw.mp4"
-SHOTS = [  # v5 (vlotter ~1s per shot; rol-shots met rustige blik; schone eindshot)
+SHOTS = [  # v6 (meer inrol-shots; einde = achterhoofd vol rollers)
     (757.5, 758.3, "opening: achterkant vol rollers, geen gezicht (titel)"),
     (175.2, 176.2, "krul van de airwrap"),
     (360.8, 361.8, "airwrap lok"),
-    (370.5, 371.6, "lok in roze roller, rustige blik"),
+    (370.5, 371.6, "lok in roze roller"),
     (433.0, 434.1, "roller bij oor indraaien"),
+    (438.0, 439.0, "roller bij slaap indraaien"),
+    (497.4, 498.4, "roller achter oor indraaien"),
     (523.2, 524.2, "airwrap bovenop"),
-    (538.7, 539.7, "lok in roller, rustige blik"),
+    (538.7, 539.7, "lok in roller"),
     (563.2, 564.2, "airwrap over de bovenkant"),
-    (576.6, 577.7, "lok in paarse roller, rustige blik"),
+    (576.6, 577.7, "lok in paarse roller"),
+    (584.2, 585.3, "paarse roller bij gezicht indraaien"),
     (706.2, 707.2, "airwrap pony"),
     (727.4, 728.5, "pony in roller"),
-    (731.4, 732.5, "bovenste roller vastzetten, rustige blik"),
-    (786.5, 787.7, "einde: kijkt in camera met rollers, handen niet in beeld"),
+    (731.4, 732.5, "bovenste roller vastzetten"),
+    (735.2, 736.2, "roller bovenop vastzetten"),
+    (760.0, 761.8, "einde: achterhoofd vol rollers, dichtbij"),
 ]
 COLOR = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
 os.makedirs("edit/clips_hq", exist_ok=True)

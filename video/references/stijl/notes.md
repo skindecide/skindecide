@@ -95,5 +95,5 @@ met de titel eroverheen (gebruiker 2026-11-30, na draai-opening). Bij twijfel ee
 
 ## Eindshot (gebruiker, 2026-12-06)
 
-Eindshot = alleen in de camera kijken met het kapsel, handen niet in beeld. Nooit kleding/shirt
+Eindshot = het kapsel zelf tonen (bv. achterhoofd vol rollers, of haar af), handen niet in beeld; in-de-camera-kijk-shots vond ze 'gek'. Nooit kleding/shirt
 goeddoen. Proces-shots ~1s ("vlotter").
