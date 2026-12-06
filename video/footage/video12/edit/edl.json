@@ -26,18 +26,6 @@
     },
     {
       "source": "raw",
-      "start": 79.0,
-      "end": 80.4,
-      "beat": "paarse roller afgerold, streng valt"
-    },
-    {
-      "source": "raw",
-      "start": 86.2,
-      "end": 87.8,
-      "beat": "paarse roller eruit, krul valt"
-    },
-    {
-      "source": "raw",
       "start": 168.8,
       "end": 170.2,
       "beat": "bovenste roze rollers eruit"
@@ -67,5 +55,5 @@
       "beat": "einde: resultaat, handen niet in beeld"
     }
   ],
-  "total_duration_s": 13.8
+  "total_duration_s": 10.8
 }

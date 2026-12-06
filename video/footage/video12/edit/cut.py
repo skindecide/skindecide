@@ -1,12 +1,10 @@
 """blowout of the day blowout of the day (video12): ~20s silent cut, picture untouched (only cut + downscale 4K->1080)."""
 import json, os, subprocess
 SRC = "raw.mp4"
-SHOTS = [  # v1 (rollers eruit; alleen shots waar de krul zichtbaar valt)
+SHOTS = [  # v2 (79.0 en 86.2 eruit: streng getrokken, geen mooie krul) (rollers eruit; alleen shots waar de krul zichtbaar valt)
     (2.7, 3.7, "opening: achterkant vol rollers, geen gezicht (titel)"),
     (51.5, 53.1, "paarse roller eruit, haar valt"),
     (60.6, 62.0, "paarse roller zijkant eruit, krul valt"),
-    (79.0, 80.4, "paarse roller afgerold, streng valt"),
-    (86.2, 87.8, "paarse roller eruit, krul valt"),
     (168.8, 170.2, "bovenste roze rollers eruit"),
     (187.7, 189.1, "roze roller bovenop eruit, haar valt"),
     (209.3, 210.5, "volume, grote krullen"),
