@@ -20,30 +20,6 @@
     },
     {
       "source": "raw",
-      "start": 43.8,
-      "end": 45.2,
-      "beat": "paarse roller zijkant los"
-    },
-    {
-      "source": "raw",
-      "start": 63.0,
-      "end": 64.4,
-      "beat": "roze roller zijkant eruit, streng valt"
-    },
-    {
-      "source": "raw",
-      "start": 68.8,
-      "end": 70.4,
-      "beat": "roze roller uitrollen, krul valt"
-    },
-    {
-      "source": "raw",
-      "start": 82.8,
-      "end": 84.4,
-      "beat": "paarse roller afgerold, krul valt"
-    },
-    {
-      "source": "raw",
       "start": 101.8,
       "end": 103.4,
       "beat": "roze roller afrollen, krul valt"
@@ -79,5 +55,5 @@
       "beat": "einde: resultaat, rustig, handen omlaag"
     }
   ],
-  "total_duration_s": 17.5
+  "total_duration_s": 11.5
 }

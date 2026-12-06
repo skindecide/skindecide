@@ -20,3 +20,9 @@
 
 **Feedback:** meer rolshots zoals de eerste twee (krul valt mooi).
 **Decisions:** + 43.8 (paarse roller zijkant), 63.0 (roze roller zijkant), 82.8 (paarse roller, krul valt), 157.0 (roller zijkant afrollen); 4K-check: los van ander haar. 8 uitrol-shots chronologisch. CRF 20 voor bestandsgrootte.
+
+## Session 1e — 2026-12-06 (v5)
+
+**Feedback:** 2e rolshot niet goed, 3e zie je niks, roze daarna geen krul, paarse daarna ook niet.
+**Decisions:** weg: 43.8, 63.0, 68.8, 82.8. Uitrol-shots: 31.2, 101.8, 157.0, 188.4.
+**Les:** krul moet duidelijk zichtbaar vallen in het shot; bij twijfel niet opnemen.
