@@ -22,3 +22,8 @@
 **Feedback:** eind cleaner (weer kleding goeddoen); shots vlotter; rol-shots waarin ze normaal kijkt.
 **Decisions:** alle shots ~1.0–1.1s; rol-shots ingekort tot het deel met rustige blik (4K-check); eindshot 748.8–750.4 (rustig, geen handen aan kleding). 11.7s, 31 MB.
 **Les:** standaard ~1s per proces-shot; eindshot kort en stil.
+
+## Session 1e — 2026-12-06 (v5)
+
+**Feedback:** meer rolshots; eindscene alleen in camera kijken met rollers, niet shirt goeddoen.
+**Decisions:** + 433.0 (roller bij oor) en 731.4 (bovenste roller vastzetten). Eindshot 786.5–787.7 (kijkt in camera, handen niet in beeld). 13 shots, 13.5s, 36 MB.

@@ -32,6 +32,12 @@
     },
     {
       "source": "raw",
+      "start": 433.0,
+      "end": 434.1,
+      "beat": "roller bij oor indraaien"
+    },
+    {
+      "source": "raw",
       "start": 523.2,
       "end": 524.2,
       "beat": "airwrap bovenop"
@@ -68,10 +74,16 @@
     },
     {
       "source": "raw",
-      "start": 748.8,
-      "end": 750.4,
-      "beat": "einde: rustig, rollers, geen kleding goeddoen"
+      "start": 731.4,
+      "end": 732.5,
+      "beat": "bovenste roller vastzetten, rustige blik"
+    },
+    {
+      "source": "raw",
+      "start": 786.5,
+      "end": 787.7,
+      "beat": "einde: kijkt in camera met rollers, handen niet in beeld"
     }
   ],
-  "total_duration_s": 11.7
+  "total_duration_s": 13.5
 }

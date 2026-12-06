@@ -92,3 +92,8 @@ een moment waarop het haar áf is (handen vrij, poseren/lachen), niet terwijl ze
 Niet openen met een shot waarin ze stilstaat en in de camera kijkt (meermaals "ongemakkelijk").
 Open met het haar en **zonder gezicht**: bij voorkeur de **achterkant** van het kapsel (knot/klemmen/pins)
 met de titel eroverheen (gebruiker 2026-11-30, na draai-opening). Bij twijfel een genummerd overzicht van opties sturen en laten kiezen.
+
+## Eindshot (gebruiker, 2026-12-06)
+
+Eindshot = alleen in de camera kijken met het kapsel, handen niet in beeld. Nooit kleding/shirt
+goeddoen. Proces-shots ~1s ("vlotter").
