@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "sources": {
+    "raw": "raw.mp4"
+  },
+  "output": "1080x1920@60, silent",
+  "title": "another day | another blowout",
+  "ranges": [
+    {
+      "source": "raw",
+      "start": 4.0,
+      "end": 4.8,
+      "beat": "opening: achterkant knot + klemmen, geen gezicht (titel)"
+    },
+    {
+      "source": "raw",
+      "start": 15.0,
+      "end": 16.6,
+      "beat": "klem zijkant eruit, krul valt"
+    },
+    {
+      "source": "raw",
+      "start": 31.0,
+      "end": 32.6,
+      "beat": "klem bovenop eruit, haar valt naar voren"
+    },
+    {
+      "source": "raw",
+      "start": 34.4,
+      "end": 35.4,
+      "beat": "losse krullen hangen"
+    },
+    {
+      "source": "raw",
+      "start": 47.0,
+      "end": 48.4,
+      "beat": "volume, grote krullen"
+    },
+    {
+      "source": "raw",
+      "start": 57.5,
+      "end": 58.7,
+      "beat": "volume, krullen"
+    },
+    {
+      "source": "raw",
+      "start": 145.0,
+      "end": 146.2,
+      "beat": "airwrap voorlok"
+    },
+    {
+      "source": "raw",
+      "start": 170.4,
+      "end": 171.6,
+      "beat": "einde: haar af, lach, handen niet in beeld"
+    }
+  ],
+  "total_duration_s": 10.0
+}
