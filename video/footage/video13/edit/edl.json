@@ -8,9 +8,9 @@
   "ranges": [
     {
       "source": "raw",
-      "start": 3.6,
-      "end": 5.2,
-      "beat": "opening: draai naar achterkant, knot + klemmen (titel)"
+      "start": 4.0,
+      "end": 4.9,
+      "beat": "opening: alleen achterkant knot + klemmen (titel)"
     },
     {
       "source": "raw",
@@ -56,10 +56,10 @@
     },
     {
       "source": "raw",
-      "start": 170.4,
-      "end": 171.6,
-      "beat": "eindresultaat, handen niet in beeld"
+      "start": 223.0,
+      "end": 225.0,
+      "beat": "eindresultaat: na airwrap, haar af, handen vrij"
     }
   ],
-  "total_duration_s": 14.2
+  "total_duration_s": 14.3
 }

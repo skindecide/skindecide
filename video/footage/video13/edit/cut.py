@@ -2,7 +2,7 @@
 import json, os, subprocess
 SRC = "raw.mp4"
 SHOTS = [  # v2 (langere draai; beide rollers eruit + wat valt; haar langer; 2x kort airwrap; eind)
-    (3.6, 5.2, "opening: draai naar achterkant, knot + klemmen (titel)"),
+    (4.0, 4.9, "opening: alleen achterkant knot + klemmen (titel)"),
     (15.0, 17.0, "roller zijkant eruit + krul valt"),
     (31.0, 33.0, "roller bovenop eruit"),
     (33.8, 35.6, "haar valt eruit, losse krullen"),
@@ -10,7 +10,7 @@ SHOTS = [  # v2 (langere draai; beide rollers eruit + wat valt; haar langer; 2x 
     (57.5, 59.5, "haar laten zien, krullen"),
     (145.0, 145.8, "airwrap kort 1"),
     (165.2, 166.0, "airwrap kort 2"),
-    (170.4, 171.6, "eindresultaat, handen niet in beeld"),
+    (223.0, 225.0, "eindresultaat: na airwrap, haar af, handen vrij"),
 ]
 COLOR = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
 os.makedirs("edit/clips_hq", exist_ok=True)

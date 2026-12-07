@@ -8,3 +8,9 @@
 
 **Feedback:** draaishot langer; beide rollers eruit laten zien + wat eruit valt; haar langer laten zien vóór airwrap; airwrap 2× kort; dan eindresultaat.
 **Decisions:** opening 3.6–5.2; roller zijkant 15.0–17.0; roller bovenop 31.0–33.0 + valt 33.8–35.6; haar 47.0–49.0 en 57.5–59.5; airwrap 145.0–145.8 en 165.2–166.0; eind 170.4–171.6. 14.2s, 39 MB.
+
+## Session 1c — 2026-12-07 (v3)
+
+**Feedback:** eindshot is niet het eind (legt airwrap weg); beginshot gek → alleen achterkant.
+**Decisions:** opening 4.0–4.9 (alleen achterkant); eindshot 223.0–225.0 (na airwrap, haar af, handen vrij). 14.3s, 38 MB.
+**Les:** eindshot pas ná het laatste styling-moment kiezen; opening altijd alleen achterkant.
