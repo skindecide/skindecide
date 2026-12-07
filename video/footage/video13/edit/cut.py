@@ -1,15 +1,16 @@
 """blowout of the day blowout of the day (video13): ~20s silent cut, picture untouched (only cut + downscale 4K->1080)."""
 import json, os, subprocess
 SRC = "raw.mp4"
-SHOTS = [  # v1 (heatless krulset-knot; opening achterkant zonder gezicht)
-    (4.0, 4.8, "opening: achterkant knot + klemmen, geen gezicht (titel)"),
-    (15.0, 16.6, "klem zijkant eruit, krul valt"),
-    (31.0, 32.6, "klem bovenop eruit, haar valt naar voren"),
-    (34.4, 35.4, "losse krullen hangen"),
-    (47.0, 48.4, "volume, grote krullen"),
-    (57.5, 58.7, "volume, krullen"),
-    (145.0, 146.2, "airwrap voorlok"),
-    (170.4, 171.6, "einde: haar af, lach, handen niet in beeld"),
+SHOTS = [  # v2 (langere draai; beide rollers eruit + wat valt; haar langer; 2x kort airwrap; eind)
+    (3.6, 5.2, "opening: draai naar achterkant, knot + klemmen (titel)"),
+    (15.0, 17.0, "roller zijkant eruit + krul valt"),
+    (31.0, 33.0, "roller bovenop eruit"),
+    (33.8, 35.6, "haar valt eruit, losse krullen"),
+    (47.0, 49.0, "haar laten zien, grote krullen"),
+    (57.5, 59.5, "haar laten zien, krullen"),
+    (145.0, 145.8, "airwrap kort 1"),
+    (165.2, 166.0, "airwrap kort 2"),
+    (170.4, 171.6, "eindresultaat, handen niet in beeld"),
 ]
 COLOR = ["-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-color_range", "tv"]
 os.makedirs("edit/clips_hq", exist_ok=True)
